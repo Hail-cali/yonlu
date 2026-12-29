@@ -1,7 +1,7 @@
 import os
 import openai
 
-openai.api_key = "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"
+openai.api_key = os.environ["OPENAI_API_KEY"]
 completion = openai.Completion()
 
 start_chat_log = '''Human: Hello, who are you?

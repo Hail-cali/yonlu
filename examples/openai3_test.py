@@ -5,7 +5,7 @@ from yonlu.bert.gpt3 import GPT
 from yonlu.bert.gpt3 import Example
 
 
-openai.api_key = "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"
+openai.api_key = os.environ["OPENAI_API_KEY"]
 
 gpt = GPT(engine="davinci",
           temperature=0.5,
